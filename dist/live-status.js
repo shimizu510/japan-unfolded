@@ -181,6 +181,7 @@
       ['Urban legend', 'Kuchisake-onna: Am I beautiful?', 'kuchisake-onna-am-i-beautiful.html', 'assets/kuchisake-onna-editorial.svg']
     ]},
     food: { label: 'FOOD & TRADITIONS', title: 'Taste the history inside everyday Japan.', image: 'assets/category-food-original.jpg', stories: [
+      ['Food & art', 'When lunch becomes a canvas', 'japanese-bento-art.html', 'assets/bento-art-nori-portrait.jpg'],
       ['Food history', 'Sushi wasn’t always like this', 'sushi-wasnt-always-like-this.html', 'assets/sushi-funazushi.jpg'],
       ['Ramen culture', 'Why ramen shops feel like a system', 'why-japan-ramen-shops-feel-like-a-system.html', 'assets/ramen-ticket-machine.jpg'],
       ['Daily life', 'Why Japanese convenience stores feel different', 'japan-konbini-convenience-stores.html', 'assets/konbini-tokyo-outdoor.jpg']
