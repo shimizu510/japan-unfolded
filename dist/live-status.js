@@ -175,6 +175,7 @@
       ['Small society', 'Five surprising facts about Japanese school life', 'japanese-school-life-surprising-facts.html', 'assets/japanese-school-cleaning.jpg']
     ]},
     folklore: { label: 'FOLKLORE & YOKAI', title: 'Step into Japan’s mysteries.', image: 'assets/category-folklore-original.jpg', stories: [
+      ['Material culture', 'The mystery of Japan’s mermaid mummies', 'japan-mermaid-mummies-sideshow-faith.html', 'assets/baien-ningyo-1825.jpg'],
       ['Yokai history', 'When Japan’s cat became a two-tailed monster', 'nekomata-japanese-two-tailed-cat.html', 'assets/nekomata-toriyama-sekien.jpg'],
       ['Art & afterlife', 'How Ancient Japan Imagined Hell', 'how-ancient-japan-imagined-hell.html', 'assets/japanese-hell-scroll-hero.jpg'],
       ['Ghost stories', 'Why old wells became doors for ghosts', 'old-wells-ghost-stories-japan.html', 'assets/old-well-day-night-editorial.jpg'],
